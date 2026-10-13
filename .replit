@@ -2,7 +2,9 @@ run = "npm start"
 modules = ["nodejs-20"]
 
 [deployment]
+build = ["npm", "install", "--omit=dev"]
 run = ["npm", "start"]
+deploymentTarget = "autoscale"
 
 [[ports]]
 localPort = 3000
